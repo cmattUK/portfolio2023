@@ -38,7 +38,7 @@ function Work(){
                         <Image src={work6} className="w-full transition ease-in-out delay-100 hover:-translate-y-1 hover:scale-110 duration-100" alt="The animex website running on a laptop"/>
                         } 
                     title="Animex" 
-                    responsabilities=": CSS | HTML | BOOTSTRAP | DESIGN | JQUERY | SQL | COLDFUSION" 
+                    responsabilities=": CSS | HTML | BOOTSTRAP | DESIGN | JS | SQL | COLDFUSION" 
                     description={
                         <p className="py-4 text-lg">
                             The organisers requested a complete redesign of their site. This was a huge undertaking by a team of two (a front-end designer and myself). 
@@ -48,17 +48,21 @@ function Work(){
                     siteButton={<Button title="visit site" link="https://animex.tees.ac.uk"/>}
                 />
                 <WorkExample 
-                    imageLink="https://www.tees.ac.uk/depts/hr/"
+                    imageLink="https://www.tees.ac.uk/sections/coursesearch/index.cfm"
                     image={
                         <Image src={work4} className=" w-full transition ease-in-out delay-100 hover:-translate-y-1 hover:scale-110 duration-100" alt="The HR website running on a laptop"/>
                         } 
-                    title="HR minisite" 
-                    responsabilities=": CSS | HTML | DESIGN | JQUERY | SQL | AJAX | COLDFUSION " 
+                    title="Course Search" 
+                    responsabilities=": CSS | HTML | DESIGN | JS | SQL | COLDFUSION | JSON" 
                     description={
-                        <p className="py-4 text-lg">I was tasked with redesigning the HR section of <BodyLink url="https://www.tees.ac.uk" external="yes" title="tees.ac.uk"/> Although much of graphic design was dictated by mockups submitted by the client there was a huge amount of server-side code to implement. 
-                        Creating the <BodyLink url="https://www.tees.ac.uk/depts/hr/jobs.cfm" title="job search" external="yes"/> was definitely a highpoint; this involved building multiple filters to asynchronously (AJAX) return search results.</p>
+                        <p className="py-4 text-lg">
+                            I was tasked with redeveloping the course search on three fronts: the <BodyLink url="https://www.tees.ac.uk/" external="yes" title="pre-search"/>(from the index), the <BodyLink url="https://www.tees.ac.uk/sections/coursesearch/index.cfm" external="yes" title="search app"/> itself and our CMS which would allow marketing to input metadata.
+                            <br/><br/>
+                            My approach was to structure data in JSON objects that could be called quickly and pulled from live data input via the CMS. Claude AI was used to structure some of the design and code for the pre-search, but the core algorithm for fuzzy matches were written by me.
+                            This was a great way to find out just how JS, JSON, SQL data and legacy structures could be integrated to provide users with quicker, more accurate course results for their query.
+                        </p>
                     }
-                   siteButton={<Button title="visit site" link="https://www.tees.ac.uk/depts/hr/"/>}
+                   siteButton={<Button title="visit site" link="https://www.tees.ac.uk/sections/coursesearch/index.cfm"/>}
                 />
           
                 <WorkExampleRight 
@@ -67,7 +71,7 @@ function Work(){
                         <Image src={work3} className="w-full transition ease-in-out delay-100 hover:-translate-y-1 hover:scale-110 duration-100" alt="An image of the Student Life website running on a laptop"/>
                         } 
                     title="Student Life" 
-                    responsabilities=": CSS | HTML | DESIGN | JQUERY | JSON | SQL | COLDFUSION" 
+                    responsabilities=": CSS | HTML | DESIGN | JS | JSON | SQL | COLDFUSION" 
                     description={
                         <p className="py-4 text-lg">With Teesside University rebranding and centralising their student facing services the client wanted a new minisite to do the same. This included some very tricky tasks such as: creating an SQL search that requested results from a Knowledge Base API using JSON objects, integrating a Chatbot, and creating animated tiles with JQUERY.</p>
                     }
